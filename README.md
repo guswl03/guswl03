@@ -71,7 +71,7 @@
 - [**KB-ITs-Your-Life-7**](https://github.com/guswl03/KB-ITs-Your-Life-7) — KB IT’s Your Life 7기 부트캠프 포트폴리오
 - [**KB IT’s Your Life 기자단 활동 기록**](https://blog.naver.com/PostList.naver?blogId=hglee1022&categoryNo=25&from=postList) — 네이버 블로그
 
-### BoB 15 · Security Study
+### BoB 15 · Security
 
 <div align="center">
   <a href="https://www.gitanimals.org/">
@@ -84,6 +84,7 @@
   </a>
 </div>
 
+- [**good-code-hunters**](https://github.com/guswl03/good-code-hunters) — BoB 바이브코딩 프로젝트
 - [**supply-chain-security-study**](https://github.com/guswl03/supply-chain-security-study) — 개발·클라우드·네트워크·AI로 확장하는 5주 공급망 보안 커리큘럼
 - [**supply-chain-security-notes**](https://github.com/guswl03/supply-chain-security-notes) — 소프트웨어 공급망 보안 학습 노트와 실습 기록
 
