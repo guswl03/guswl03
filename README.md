@@ -84,6 +84,8 @@
   </a>
 </div>
 
+- [**KISEWAY**](https://github.com/bobkise) — BoB 15기 2차 팀 프로젝트 · 의료 문서의 개인정보를 보호하는 AI 게이트웨이
+- [**아는척**](https://github.com/rkddlsxo/kirothon-team-005) — KIROTHON 2026 · 낯선 표현의 뜻을 알려주고 답장을 추천하는 Windows 앱
 - [**BoB15-일상기록**](https://blog.naver.com/PostList.naver?blogId=hglee1022&from=postList&categoryNo=36) — BoB 일상 블로그
 - [**good-code-hunters**](https://github.com/guswl03/good-code-hunters) — BoB 바이브코딩 프로젝트
 - [**Desktop-Migam-Window**](https://github.com/guswl03/Desktop-Migam-Window) — Windows 11 Tauri 2 + Rust 데스크톱 펫
